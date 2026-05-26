@@ -1,11 +1,16 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SuperBrawl Highscores</title>
-</head>
-<body>
-   <h1>hej</h1> 
-</body>
-</html>
+{% extends "layout.njk" %}
+
+{% block content %}
+<main>
+    <h1>SUPERBRAWL HIGHSCORE LIST</h1>
+    <ul class="score-list">
+    {% for score in highscores %}
+    <ul class="score-list-row">
+    <li><h2 class="name">{{ score.name }}</h2></li>
+    <li><h2 class="score">{{ score.score }}</h2></li>
+    <li><h2 class="date">{{ score.created_at }}</h2></li>
+    </ul>
+    {% endfor %}
+    </ul>
+</main>
+{% endblock %}

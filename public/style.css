@@ -1,0 +1,30 @@
+body {
+    background-color: black;
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    padding: 10px;
+}
+
+.score-list {
+    background-color: darkslategray;
+    margin-left: 12.5vw;
+    margin-right: 12.5vw;   
+}
+.score-list-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
